@@ -1,0 +1,22 @@
+# role: known       = expected >=1 interventional cancer trial whose INTERVENTION names the gene product
+#       zero        = passenger gene, expected no such trial
+#       preclinical = immunotherapy literature but expected no trial (PROPOSED, awaiting approval)
+# extra_terms: curated protein-level names that HGNC does not list (searched + matched in addition to HGNC symbols)
+# d_alias:     twin symbol for construct D; must be an HGNC previous/alias symbol (checked at build time)
+genes:
+  PRAME:  {role: known, antigen_class: TAA, d_alias: MAPE}
+  CTAG1B: {role: known, antigen_class: TAA, d_alias: NY-ESO-1}
+  MAGEA4: {role: known, antigen_class: TAA, d_alias: MAGE4, extra_terms: [MAGE-A4]}
+  BIRC5:  {role: known, antigen_class: TAA, d_alias: survivin}
+  ERBB2:  {role: known, antigen_class: TSA, d_alias: HER2}
+  KRAS:   {role: known, antigen_class: TSA, d_alias: KRAS2}
+  EGFR:   {role: known, antigen_class: TSA, d_alias: ERBB1}
+  H3-3A:  {role: known, antigen_class: TSA, d_alias: H3F3A, extra_terms: [H3.3K27M, H3.3 K27M, H3K27M]}
+  KRT3:   {role: zero, antigen_class: TSA, d_alias: CK3}
+  MRPL10: {role: zero, antigen_class: TSA, d_alias: MRPL8}
+  ZC3H3:  {role: zero, antigen_class: TSA, d_alias: KIAA0150}
+  EVI2B:  {role: zero, antigen_class: TSA, d_alias: EVDB}
+  H1-1:   {role: zero, antigen_class: TSA, d_alias: HIST1H1A}
+  RADX:   {role: zero, antigen_class: TSA, d_alias: CXorf57}
+  PIWIL2: {role: preclinical, antigen_class: TAA, d_alias: HILI}
+  MAGEB2: {role: preclinical, antigen_class: TAA, d_alias: DAM6}

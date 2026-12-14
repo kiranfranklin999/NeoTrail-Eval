@@ -1,0 +1,111 @@
+{
+ "download_date": "2026-12-03",
+ "retrieved_at_utc": "2026-12-03T04:50:53+00:00",
+ "source": "oncokb",
+ "source_url": "https://www.oncokb.org/api/v1/utils/cancerGeneList",
+ "oncokb_data_version": {
+  "version": "v7.8",
+  "date": "11/25/2026"
+ },
+ "n_genes_in_source": 1247,
+ "sha256": "140ff34139cccdd1cec912ed1441bc6ee00eafcac67ec9105243bcab29fb4827",
+ "licence_note": "UNVERIFIED: OncoKB redistribution terms were not readable from the site. Check https://www.oncokb.org/terms before publishing this file.",
+ "genes": {
+  "PRAME": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "CTAG1B": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "MAGEA4": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "BIRC5": {
+   "driver_class": "oncogene",
+   "in_source_list": true,
+   "source_gene_type": "ONCOGENE",
+   "matched_via": "symbol"
+  },
+  "ERBB2": {
+   "driver_class": "oncogene",
+   "in_source_list": true,
+   "source_gene_type": "ONCOGENE",
+   "matched_via": "symbol"
+  },
+  "KRAS": {
+   "driver_class": "oncogene",
+   "in_source_list": true,
+   "source_gene_type": "ONCOGENE",
+   "matched_via": "symbol"
+  },
+  "EGFR": {
+   "driver_class": "oncogene",
+   "in_source_list": true,
+   "source_gene_type": "ONCOGENE",
+   "matched_via": "symbol"
+  },
+  "H3-3A": {
+   "driver_class": "oncogene",
+   "in_source_list": true,
+   "source_gene_type": "ONCOGENE",
+   "matched_via": "symbol"
+  },
+  "KRT3": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "MRPL10": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "ZC3H3": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "EVI2B": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "H1-1": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "RADX": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "PIWIL2": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  },
+  "MAGEB2": {
+   "driver_class": "none",
+   "in_source_list": false,
+   "source_gene_type": null,
+   "matched_via": null
+  }
+ }
+}

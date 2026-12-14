@@ -1,0 +1,28 @@
+# Decision rule thresholds. Stated verbatim in the system prompt.
+#
+# Binding is judged per MHC class, by IC50 OR eluted-ligand (EL) %rank; the better class wins.
+#   strong: IC50 < ic50_strong_lt            OR  EL rank < el_rank_strong_lt
+#   weak:   IC50 <= ic50_weak_lte            OR  EL rank <= el_rank_weak_lte
+#   none:   neither
+binding:
+  class_i:
+    ic50_strong_lt: 50        # team convention (original brief)
+    ic50_weak_lte: 500        # team convention (original brief)
+    el_rank_strong_lt: 0.5    # NetMHCpan-4.1 default, verified 2026-12-03 on the DTU service page
+    el_rank_weak_lte: 2.0     # NetMHCpan-4.1 default, verified 2026-12-03
+  class_ii:
+    ic50_strong_lt: 50        # UNVERIFIED: assumed equal to class I; confirm your team's class II IC50 cut-offs
+    ic50_weak_lte: 500        # UNVERIFIED: same
+    el_rank_strong_lt: 1.0    # NetMHCIIpan-4.3 default, verified 2026-12-03
+    el_rank_weak_lte: 5.0     # NetMHCIIpan-4.3 default, verified 2026-12-03
+
+# Expression evidence
+taa_tpm:                      # tumour-associated antigens (gene expression)
+  absent_lt: 1                # TPM < 1 -> not expressed
+  sufficient_gte: 10          # TPM >= 10 -> sufficient
+tsa_rna_alt_reads:            # tumour-specific antigens (mutation seen in RNA)
+  expressed_gt: 2             # alt reads > 2 -> expressed (team convention)
+
+# TAA candidates with NO peptide / binding values (the HTML report's TAA table has only a TPM)
+taa_no_peptide:
+  expressed_gt_tpm: 2         # PROPOSED default (user brief 2026-12-07), UNVERIFIED against any literature convention

@@ -1,0 +1,2300 @@
+{
+ "snapshot_date": "2026-12-02",
+ "sources": {
+  "hgnc": "https://rest.genenames.org/fetch/symbol/{}",
+  "clinicaltrials_gov": "https://clinicaltrials.gov/api/v2/studies",
+  "europe_pmc": "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+ },
+ "genes": {
+  "PRAME": {
+   "hgnc": {
+    "hgnc_id": "HGNC:9336",
+    "approved_symbol": "PRAME",
+    "name": "PRAME nuclear receptor transcriptional regulator",
+    "prev_symbols": [
+     "MAPE"
+    ],
+    "alias_symbols": [
+     "CT130"
+    ]
+   },
+   "search_terms": [
+    "PRAME",
+    "MAPE",
+    "CT130"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 23,
+    "scanned": 23,
+    "verified": [
+     {
+      "nct_id": "NCT03503968",
+      "title": "TCR Modified T Cells MDG1011 in High Risk Myeloid and Lymphoid Neoplasms",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT02750995",
+      "title": "Peptide Vaccination in Combination With Azacitidine for Patients With MDS and AML",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT04679194",
+      "title": "Study of Mana 312 (Multi Tumor-Associated Antigen T Cells) in Adults With AML/MDS After HSCT",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT07686367",
+      "title": "Testing the Anti-Cancer Drug, Brenetafusp (IMCF106C), in Rare Cancers",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT01333046",
+      "title": "Administration of TAA-Specific CTLs; Hodgkin or Non-Hodgkin Lymphoma; TACTAL",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT01853878",
+      "title": "A Study to Demonstrate the Benefit of a New Kind of Anti-cancer Treatment [PReferentially Expressed Antigen of MElanoma (PRAME) Immunotherapy] for Patients With Non-Small Cell Lung Cancer (NSCLC), After Removal of Their Tumor",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT01734304",
+      "title": "DC Vaccination for Postremission Therapy in AML",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT00423254",
+      "title": "Safety and Immune Response to a Multi-component Immune Based Therapy (MKC1106-PP) for Patients With Advanced Cancer.",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT07664735",
+      "title": "A Study to Evaluate OPB-201 in Recurrent Endometrial and Platinum-resistant Ovarian Cancer.",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT02743611",
+      "title": "Safety & Activity of Controllable PRAME-TCR Therapy in Previously Treated AML/MDS or Metastatic Uveal Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT02405338",
+      "title": "DC Vaccination for Post-remission Therapy in AML",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     },
+     {
+      "nct_id": "NCT02203903",
+      "title": "Multi-institutional Prospective Research of Expanded Multi-antigen Specifically Oriented Lymphocytes for the Treatment of VEry High Risk Hematopoietic Malignancies",
+      "matched_field": "intervention",
+      "matched_term": "PRAME"
+     }
+    ],
+    "rejected_string_hits": 11
+   },
+   "literature": {
+    "query": "(\"PRAME\" OR \"MAPE\" OR \"CT130\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 2559,
+    "records": [
+     {
+      "pmid": "41985065",
+      "doi": "10.1158/1078-0432.ccr-25-2726",
+      "title": "A Novel Nanobody-Based TCR-like CAR T Therapy Targeting PRAME for the Treatment of Acute Myeloid Leukemia."
+     },
+     {
+      "pmid": "43108287",
+      "doi": "10.1007/s00262-026-04546-1",
+      "title": "Development and in vitro characterization of a bispecific TCR-like antibody targeting the PRAME&lt;sub&gt;301-309&lt;/sub&gt;/HLA-A*24:02 complex for cancer immunotherapy."
+     },
+     {
+      "pmid": "42674817",
+      "doi": "10.21873/cgp.20605",
+      "title": "Integrated Immunotherapy Target Atlas for Ewing Sarcoma."
+     },
+     {
+      "pmid": "42184246",
+      "doi": "10.1097/coc.0000000000001335",
+      "title": "The Landscape of Clinical Trials for TCR-T Cell Therapy."
+     },
+     {
+      "pmid": "42822041",
+      "doi": "10.1080/21645515.2026.2732759",
+      "title": "12th Immunotherapy of Cancer Conference (ITOC12): A meeting report."
+     },
+     {
+      "pmid": "43046644",
+      "doi": "10.1111/ddg.70578",
+      "title": "CAR T cells in skin cancer: From experimental promise to clinical translation."
+     },
+     {
+      "pmid": "42517272",
+      "doi": "10.1080/21645515.2026.2708435",
+      "title": "The evolution of cellular therapies in sarcoma: Breakthroughs, challenges, and future directions."
+     },
+     {
+      "pmid": "42919351",
+      "doi": "10.1186/s40164-026-00848-3",
+      "title": "Innovations and emerging trends in adoptive cell therapies for solid tumors: engineering strategies and clinical translation."
+     },
+     {
+      "pmid": "42316257",
+      "doi": "10.1186/s13046-026-03762-y",
+      "title": "Cellular immunotherapy in melanoma: the next frontier in cancer treatment."
+     },
+     {
+      "pmid": "42734903",
+      "doi": "10.1002/cncr.70612",
+      "title": "Top advances of the year in autologous cellular therapy in melanoma and solid tumors."
+     }
+    ]
+   }
+  },
+  "CTAG1B": {
+   "hgnc": {
+    "hgnc_id": "HGNC:2491",
+    "approved_symbol": "CTAG1B",
+    "name": "cancer/testis antigen 1B",
+    "prev_symbols": [
+     "CTAG",
+     "CTAG1"
+    ],
+    "alias_symbols": [
+     "NY-ESO-1",
+     "LAGE2B",
+     "LAGE2A",
+     "ESO1",
+     "CT6.1"
+    ]
+   },
+   "search_terms": [
+    "CTAG1B",
+    "CTAG",
+    "CTAG1",
+    "NY-ESO-1",
+    "LAGE2B",
+    "LAGE2A",
+    "ESO1",
+    "CT6.1"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 139,
+    "scanned": 100,
+    "verified": [
+     {
+      "nct_id": "NCT01584115",
+      "title": "Clinical Trial of a Therapeutic Vaccine With NY-ESO-1 in Combination With the Adjuvant Monophosphoryl Lipid A (MPLA)",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02166905",
+      "title": "DEC-205/NY-ESO-1 Fusion Protein CDX-1401, Poly ICLC, and IDO1 Inhibitor INCB024360 in Treating Patients With Ovarian, Fallopian Tube, or Primary Peritoneal Cancer in Remission",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02737787",
+      "title": "A Phase I Study of WT1 or NY-ESO-1 Vaccine and Nivolumab For Recurrent Ovarian Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT06889766",
+      "title": "NY-ESO-1-redirected T Cells in Patients With Advanced Melanoma and Sarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03450122",
+      "title": "Modified T Cells, Chemotherapy, and Aldesleukin With or Without LV305 and CMB305 in Treating Participants With Advanced or Recurrent Sarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02750995",
+      "title": "Peptide Vaccination in Combination With Azacitidine for Patients With MDS and AML",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03697824",
+      "title": "Clinical Trial of Safety, Tolerability and Antitumor Activity of Genetically Engineered T Cells in Combination With Anti-Cancer Agents in Relapsed and Refractory Synovial Sarcoma Expressing New York Esophageal Antigen-1 (NY-ESO-1) and/or LAGE-1a",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03462316",
+      "title": "NY-ESO-1-specific T Cell Receptor (TCR) T Cell in Sarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT06066359",
+      "title": "Ph I/II Trial of Cord Blood-derived NK Cells With NY-ESO-1 TCR/IL-15 for R/R Myeloma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT05881525",
+      "title": "NY-ESO-1 TCR-T Cells for NY-ESO-1 Positive Subjects With Advanced Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00944580",
+      "title": "A Vaccine Study for High Risk Cancers",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03399448",
+      "title": "NY-ESO-1-redirected CRISPR (TCRendo and PD1) Edited T Cells (NYCE T Cells)",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01795976",
+      "title": "NY-ESO-1 T Cells in OG Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01159288",
+      "title": "Trial of a Vaccination With Tumor Antigen-loaded Dendritic Cell-derived Exosomes",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT07389239",
+      "title": "A Study Evaluating the Immunotherapy Treatment for Ovarian Cancer and Other Advanced Malignancies.",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00199901",
+      "title": "Study of NY-ESO-1 ISCOMATRIX® in Patients With High-risk, Resected Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT05549921",
+      "title": "Phase II Study of TAEST16001 in Soft Tissue Sarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT05620693",
+      "title": "Study of NY-ESO-1 TCR-T in Advanced Soft Tissue Sarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02015416",
+      "title": "A Phase 1 Trial of NY-ESO-1 With GLA-SE in Patients With Unresectable or Metastatic Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03175705",
+      "title": "Adoptive Transfer of Specific HCC Antigens CD8+ T Cells for Treating Patients With Relapsed/Advanced HCC",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00079144",
+      "title": "Lymphocyte-Depleting Nonmyeloablative Preparative Chemotherapy Followed By Autologous Lymphocyte Infusion, Peptide Vaccine Plus Montanide ISA-51, and Interleukin-2 in Treating Patients With Metastatic Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01350401",
+      "title": "Phase I/II Study to Assess the Safety and Activity of Enhanced TCR Transduced Autologous T Cells in Metastatic Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01457131",
+      "title": "Modified White Blood Cells That Secrete IL-2 and Express a Protein That Targets the ESO-1tumor Protein for Metastatic Cancer",
+      "matched_field": "intervention",
+      "matched_term": "ESO1"
+     },
+     {
+      "nct_id": "NCT01477021",
+      "title": "Autologous T Cells and Cyclophosphamide in Treating Patients With Soft Tissue Sarcoma That is Metastatic or Cannot Be Removed By Surgery",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT05479045",
+      "title": "A Combination Therapy Strategy to Prevent Anti-PD-1 Therapy Resistance in Metastatic Ovarian Cancer Patients",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01522820",
+      "title": "Vaccine Therapy With or Without Sirolimus in Treating Patients With NY-ESO-1 Expressing Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00616941",
+      "title": "Phase 1 Study of NY-ESO-1 Overlapping Peptides in Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01536054",
+      "title": "Sirolimus and Vaccine Therapy in Treating Patients With Stage II-IV Ovarian Epithelial, Fallopian Tube, or Primary Peritoneal Cavity Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03017131",
+      "title": "Genetically Modified T Cells and Decitabine in Treating Patients With Recurrent or Refractory Ovarian, Primary Peritoneal, or Fallopian Tube Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03206047",
+      "title": "Atezolizumab, Guadecitabine, and CDX-1401 Vaccine in Treating Patients With Recurrent Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT04878484",
+      "title": "Evaluate TCRT-ESO-A2 Autologous T Cells Expressing TCR Specific for NY-ESO-1 in Subjects With Advanced Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00518206",
+      "title": "Study of NY-ESO-1 ISCOMATRIX® in Patients With Measurable Stage III or IV Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT05989828",
+      "title": "A2-ESO-1 TCR-Engineered T Cells for Relapsed/Refractory Advanced or Metastatic NY-ESO-1 Overexpression Positive Triple Negative Breast Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01176474",
+      "title": "Vaccine Combining Multiple Class I Peptides and Montanide ISA 51VG With Escalating Doses of Anti-PD-1 Antibody Nivolumab or Ipilimumab With Nivolumab For Patients With Resected Stages IIIC/ IV Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01308294",
+      "title": "Immunotherapy of HLA-A2 Positive Stage II-IV Melanoma Patients",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00142454",
+      "title": "NY-ESO-1 Protein Vaccine With Imiquimod in Melanoma (Adjuvant Setting)",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01697527",
+      "title": "Gene and Vaccine Therapy in Treating Patients With Advanced Malignancies",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01343043",
+      "title": "A Pilot Study of Genetically Engineered NY-ESO-1 Specific NY-ESO-1ᶜ²⁵⁹T in HLA-A2+ Patients With Synovial Sarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00020397",
+      "title": "Vaccine Therapy in Treating Patients With Refractory Metastatic Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00819806",
+      "title": "CpG 7909/Montanide ISA 720 With or Without Cyclophosphamide in Combination Either With NY-ESO-1-derived Peptides or the NY-ESO-1 Protein for NY-ESO-1-expressing Tumors",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02833506",
+      "title": "Sirolimus and Vaccine Therapy in Treating Patients With Stage II-IV Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00821652",
+      "title": "Randomized, Double Blind, Placebo-controlled Topical Resiquimod Adjuvant for NY-ESO-1 Protein Vaccination",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02059850",
+      "title": "NY-ESO-1 Specific T Cells After Cyclophosphamide in Treating Patients With Advanced Synovial Sarcoma or Myxoid/Round Cell Liposarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT03358719",
+      "title": "DEC-205/NY-ESO-1 Fusion Protein CDX-1401, Poly ICLC, Decitabine, and Nivolumab in Treating Patients With Myelodysplastic Syndrome or Acute Myeloid Leukemia",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00112957",
+      "title": "Vaccine Therapy in Patients With Stage II, III, or IV Epithelial Ovarian, Fallopian Tube, or Peritoneal Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00292045",
+      "title": "Immunization With NY-ESO-1 Protein Combined With CpG 7909 in Patients With Prostate Cancer",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02775292",
+      "title": "Gene-Modified T Cells, Vaccine Therapy, and Nivolumab in Treating Patients With Stage IV or Locally Advanced Solid Tumors Expressing NY-ESO-1",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00070070",
+      "title": "Vaccine Therapy in Treating Patients With Transitional Cell Carcinomas",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02319824",
+      "title": "NY-ESO-1-Specific T-cells in Treating Patients With Advanced NY-ESO-1-Expressing Sarcomas Receiving Palliative Radiation Therapy",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00112242",
+      "title": "Immunotherapy of Stage III/IV Melanoma Patients",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00291473",
+      "title": "Safety and Immunogenicity of CHP-HER2 and CHP-NY-ESO-1 Protein With OK-432 in Antigen-Expressing Cancers",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00027911",
+      "title": "Vaccine Therapy and Sargramostim in Treating Patients With Soft Tissue Sarcoma",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT02070406",
+      "title": "Gene-Modified T Cells, Vaccine Therapy, and Ipilimumab in Treating Patients With Locally Advanced or Metastatic Malignancies",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01982487",
+      "title": "Vaccine Therapy and IDO1 Inhibitor INCB024360 in Treating Patients With Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer Who Are in Remission",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT00299728",
+      "title": "NY-ESO-1 Protein With Montanide and CpG 7909 as Cancer Vaccine in Several Tumors",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     },
+     {
+      "nct_id": "NCT01834248",
+      "title": "DEC-205/NY-ESO-1 Fusion Protein CDX-1401and Decitabine in Treating Patients With Myelodysplastic Syndrome or Acute Myeloid Leukemia",
+      "matched_field": "intervention",
+      "matched_term": "NY-ESO-1"
+     }
+    ],
+    "rejected_string_hits": 44
+   },
+   "literature": {
+    "query": "(\"CTAG1B\" OR \"CTAG\" OR \"CTAG1\" OR \"NY-ESO-1\" OR \"LAGE2B\" OR \"LAGE2A\" OR \"ESO1\" OR \"CT6.1\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 7132,
+    "records": [
+     {
+      "pmid": null,
+      "doi": "10.21203/rs.3.rs-11414448/v1",
+      "title": "Phage display-derived TCR-T cells targeting KRASG12V and CTAG1B suppress colorectal and esophageal tumors"
+     },
+     {
+      "pmid": "42827984",
+      "doi": "10.3389/fimmu.2026.1901504",
+      "title": "CAR T cell-induced interferon gamma enhances MHC class I expression and sensitizes neuroblastoma to TCR-engineered T cell therapy."
+     },
+     {
+      "pmid": "42870779",
+      "doi": "10.21037/tcr-2026-1627",
+      "title": "Cellular immunotherapy for lung cancer: current clinical evidence, translational challenges, and future perspectives: a narrative review."
+     },
+     {
+      "pmid": "42517272",
+      "doi": "10.1080/21645515.2026.2708435",
+      "title": "The evolution of cellular therapies in sarcoma: Breakthroughs, challenges, and future directions."
+     },
+     {
+      "pmid": "42856948",
+      "doi": "10.1016/j.pccm.2026.08.002",
+      "title": "Adoptive cell therapy in lung cancer: progress, challenges, and prospects."
+     },
+     {
+      "pmid": "42919351",
+      "doi": "10.1186/s40164-026-00848-3",
+      "title": "Innovations and emerging trends in adoptive cell therapies for solid tumors: engineering strategies and clinical translation."
+     },
+     {
+      "pmid": "42987830",
+      "doi": "10.1016/j.xcrm.2026.103128",
+      "title": "Antigen scaffolds drive preferential expansion of functional genetically engineered CAR and TCR T cells."
+     },
+     {
+      "pmid": "42878659",
+      "doi": "10.1158/2326-6066.cir-26-0181",
+      "title": "Cullin-5 RING E3 ligase limits CD8⁺ T-cell persistence and effector responses during chronic antigen stimulation."
+     },
+     {
+      "pmid": null,
+      "doi": null,
+      "title": "14 Evaluation of the Effects of the HIF-2α Inhibitor Belzutifan on T-cell–Mediated Cytotoxicity in Renal Cell Carcinoma"
+     },
+     {
+      "pmid": "42617602",
+      "doi": "10.1016/j.xcrm.2026.102998",
+      "title": "Scalable generation of hematopoietic stem cell-engineered off-the-shelf mono-specific cytotoxic T cells targeting solid tumors."
+     }
+    ]
+   }
+  },
+  "MAGEA4": {
+   "hgnc": {
+    "hgnc_id": "HGNC:6802",
+    "approved_symbol": "MAGEA4",
+    "name": "MAGE family member A4",
+    "prev_symbols": [
+     "MAGE4"
+    ],
+    "alias_symbols": [
+     "MAGE4A",
+     "MAGE4B",
+     "MAGE-41",
+     "MAGE-X2",
+     "MGC21336",
+     "CT1.4"
+    ]
+   },
+   "search_terms": [
+    "MAGEA4",
+    "MAGE4",
+    "MAGE4A",
+    "MAGE4B",
+    "MAGE-41",
+    "MAGE-X2",
+    "MGC21336",
+    "CT1.4",
+    "MAGE-A4"
+   ],
+   "curated_terms": [
+    "MAGE-A4"
+   ],
+   "trials": {
+    "api_total": 25,
+    "scanned": 25,
+    "verified": [
+     {
+      "nct_id": "NCT07467122",
+      "title": "Exploratory Clinical Study of TCR-T for MAGE-A4-positive Mesenchymal Malignancies",
+      "matched_field": "intervention",
+      "matched_term": "MAGE-A4"
+     },
+     {
+      "nct_id": "NCT01694472",
+      "title": "Clinical Safety and Preliminary Efficacy of MAGE-A4 TCR Gene-Modified T Cells to Treat Malignant Tumors",
+      "matched_field": "intervention",
+      "matched_term": "MAGE-A4"
+     },
+     {
+      "nct_id": "NCT07613723",
+      "title": "A Study to Test the Safety, Tolerability and Effect of ZI-MA4-1 for Patients With Locally Advanced or Metastatic Solid Malignancies",
+      "matched_field": "intervention",
+      "matched_term": "MAGE-A4"
+     },
+     {
+      "nct_id": "NCT03970746",
+      "title": "Safety, Immunogenicity and Preliminary Clinical Activity Study of PDC*lung01 Cancer Vaccine in NSCLC",
+      "matched_field": "intervention",
+      "matched_term": "MAGEA4"
+     },
+     {
+      "nct_id": "NCT04199559",
+      "title": "Evaluating Combination Therapy Using Autologous Dendritic Cells Pulsed With Antigen Peptides and Nivolumab for Subjects With Advanced Non-Small Cell Lung Cancer",
+      "matched_field": "intervention",
+      "matched_term": "MAGE-A4"
+     },
+     {
+      "nct_id": "NCT03132922",
+      "title": "MAGE-A4ᶜ¹º³²T for Multi-Tumor",
+      "matched_field": "intervention",
+      "matched_term": "MAGE-A4"
+     },
+     {
+      "nct_id": "NCT06170294",
+      "title": "MAGE-A4-directed TCR-T in the Treatment Amongst Subjects With Advanced Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "MAGE-A4"
+     }
+    ],
+    "rejected_string_hits": 18
+   },
+   "literature": {
+    "query": "(\"MAGEA4\" OR \"MAGE4\" OR \"MAGE4A\" OR \"MAGE4B\" OR \"MAGE-41\" OR \"MAGE-X2\" OR \"MGC21336\" OR \"CT1.4\" OR \"MAGE-A4\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 1697,
+    "records": [
+     {
+      "pmid": "42959047",
+      "doi": "10.3389/fonc.2026.1906141",
+      "title": "Association of MAGEA4 expression with molecular and immune subtypes and clinical outcomes in recurrent bladder cancer."
+     },
+     {
+      "pmid": "43031351",
+      "doi": "10.1080/14712598.2026.2763965",
+      "title": "How could MAGEA4 targeting transform synovial sarcoma care?"
+     },
+     {
+      "pmid": "42884102",
+      "doi": "10.3390/ijms27198859",
+      "title": "Bench-to-Bedside Perspectives on the Development of Soluble TCR-Based Protein Biologics: Current Landscape, Control Strategy and Future Direction."
+     },
+     {
+      "pmid": "43028128",
+      "doi": "10.3390/ijms27219882",
+      "title": "Biomarkers for Cancer Immunotherapy: Advances, Challenges, and Clinical Applications."
+     },
+     {
+      "pmid": "42517272",
+      "doi": "10.1080/21645515.2026.2708435",
+      "title": "The evolution of cellular therapies in sarcoma: Breakthroughs, challenges, and future directions."
+     },
+     {
+      "pmid": "42320989",
+      "doi": "10.1136/jitc-2025-014656",
+      "title": "Advances in immunotherapies in ovarian cancer."
+     },
+     {
+      "pmid": "42919351",
+      "doi": "10.1186/s40164-026-00848-3",
+      "title": "Innovations and emerging trends in adoptive cell therapies for solid tumors: engineering strategies and clinical translation."
+     },
+     {
+      "pmid": "39905312",
+      "doi": "10.1186/s10020-025-01079-8",
+      "title": "Exploring the role and mechanisms of MAGEA4 in tumorigenesis, regulation, and immunotherapy."
+     },
+     {
+      "pmid": null,
+      "doi": null,
+      "title": "Antigen-Guided Synthetic Receptor Engineering for Safer T Cell Immunotherapy in Solid Tumors"
+     },
+     {
+      "pmid": "41694348",
+      "doi": "10.3389/fimmu.2026.1755751",
+      "title": "T cell immunotherapy for solid tumors: limitations, progress, and future prospects."
+     }
+    ]
+   }
+  },
+  "BIRC5": {
+   "hgnc": {
+    "hgnc_id": "HGNC:593",
+    "approved_symbol": "BIRC5",
+    "name": "baculoviral IAP repeat containing 5",
+    "prev_symbols": [
+     "API4"
+    ],
+    "alias_symbols": [
+     "EPR-1",
+     "survivin"
+    ]
+   },
+   "search_terms": [
+    "BIRC5",
+    "API4",
+    "EPR-1",
+    "survivin"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 49,
+    "scanned": 49,
+    "verified": [
+     {
+      "nct_id": "NCT04212377",
+      "title": "Dendritic Cells for Immunotherapy of Metastatic Endometrial Cancer Patients",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT00499577",
+      "title": "Stem Cell Transplant, Chemotherapy, and Biological Therapy in Treating Patients With High-Risk or Refractory Multiple Myeloma",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT02851056",
+      "title": "Survivin Vaccine : Multiple Myeloma Autologous Hematopoietic Cell Transplant (HCT)",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT03762291",
+      "title": "Multiple Myeloma Trial of Orally Administered Salmonella Based Survivin Vaccine",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT00197860",
+      "title": "Dendritic Cell Based Therapy of Renal Cell Carcinoma",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT00197912",
+      "title": "Dendritic Cell Based Therapy of Malignant Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT05283109",
+      "title": "ETAPA I: Peptide-based Tumor Associated Antigen Vaccine in GBM",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT01543464",
+      "title": "Peptide Vaccine and Temozolomide for Metastatic Melanoma Patients",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT01446731",
+      "title": "Dendritic Cell Vaccination and Docetaxel for Patients With Prostate Cancer",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT01416038",
+      "title": "Phase 1 Study of a Cancer Vaccine to Treat Patients With Advanced Stage Ovarian, Fallopian or Peritoneal Cancer",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT04679194",
+      "title": "Study of Mana 312 (Multi Tumor-Associated Antigen T Cells) in Adults With AML/MDS After HSCT",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT06524063",
+      "title": "Targeted Survivin DC Cell Injection for the Treatment of GBM",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT01333046",
+      "title": "Administration of TAA-Specific CTLs; Hodgkin or Non-Hodgkin Lymphoma; TACTAL",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT00499083",
+      "title": "Paclitaxel, Cyclophosphamide & Doxorubicin, Autologous Dendritic Cells & Surgery in Stage II/III Breast Cancer (Women)",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT00108875",
+      "title": "Survivin Peptide Vaccination for Patients With Advanced Melanoma, Pancreatic, Colon and Cervical Cancer",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT02323230",
+      "title": "A Study of DPX-Survivac Vaccine Therapy in Patients With Recurrent Survivin-expressing DLBCL",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT01250470",
+      "title": "Vaccine Therapy and Sargramostim in Treating Patients With Malignant Glioma",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT02787915",
+      "title": "DC1s-CTL Cellular Therapy for Renal Cell Carcinoma",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT00961844",
+      "title": "Trial for Vaccine Therapy With Dendritic Cells in Patients With Metastatic Malignant Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT00074230",
+      "title": "Vaccine Therapy in Treating Patients With Stage IV Cutaneous Melanoma",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT00573495",
+      "title": "Multipeptide Vaccine for Advanced Breast Cancer",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT02026362",
+      "title": "Multiple Antigen Specific Cell Therapy (MASCT) for Hepatocellular Carcinoma(HCC) Patients After Radical Resection or Radio Frequency Ablation(RFA).",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT01197625",
+      "title": "Vaccine Therapy in Curative Resected Prostate Cancer Patients",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT05000801",
+      "title": "Clinical Study of DC-AML Cells in the Treatment of Acute Myeloid Leukemia",
+      "matched_field": "intervention",
+      "matched_term": "survivin"
+     },
+     {
+      "nct_id": "NCT06094101",
+      "title": "Personalized Vaccination in Fusion+ Sarcoma Patients (PerVision)",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT01456065",
+      "title": "Safety of Active Immunotherapy in Subjects With Ovarian Cancer",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT07715097",
+      "title": "Survivin-Targeted Dendritic Cell (DC) Cell Injection for Newly Diagnosed Glioblastoma",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT04199559",
+      "title": "Evaluating Combination Therapy Using Autologous Dendritic Cells Pulsed With Antigen Peptides and Nivolumab for Subjects With Advanced Non-Small Cell Lung Cancer",
+      "matched_field": "intervention",
+      "matched_term": "Survivin"
+     },
+     {
+      "nct_id": "NCT02203903",
+      "title": "Multi-institutional Prospective Research of Expanded Multi-antigen Specifically Oriented Lymphocytes for the Treatment of VEry High Risk Hematopoietic Malignancies",
+      "matched_field": "intervention",
+      "matched_term": "SURVIVIN"
+     }
+    ],
+    "rejected_string_hits": 20
+   },
+   "literature": {
+    "query": "(\"BIRC5\" OR \"API4\" OR \"EPR-1\" OR \"survivin\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 16274,
+    "records": [
+     {
+      "pmid": "43074093",
+      "doi": "10.1186/s40164-026-00838-5",
+      "title": "Immunomodulatory peptides for cancer therapy: mechanisms, applications, and precision immunotherapy."
+     },
+     {
+      "pmid": "42863555",
+      "doi": "10.1016/j.ejphar.2026.179424",
+      "title": "Survivin mRNA-lipid nanoparticles promote activation of CD8&lt;sup&gt;+&lt;/sup&gt;Granzyme B&lt;sup&gt;+&lt;/sup&gt; T cells and effector memory formation for effective oral cancer immunotherapy."
+     },
+     {
+      "pmid": "42632152",
+      "doi": "10.1016/j.neurot.2026.e01035",
+      "title": "Immunotherapy for Glioma: A compartmental framework for resistance and rational combination design."
+     },
+     {
+      "pmid": "42723498",
+      "doi": "10.1002/cncr.70581",
+      "title": "The evolving role of immunotherapy in ovarian cancer."
+     },
+     {
+      "pmid": "43048262",
+      "doi": "10.1177/11769351261500680",
+      "title": "Identification of Immune-Associated Hub Genes Related to the G2/M Checkpoint Pathway in Bladder Cancer Through Integrated Bioinformatics Analysis."
+     },
+     {
+      "pmid": "42783510",
+      "doi": "10.3390/jpm16090479",
+      "title": "Immunotherapy for Newly Diagnosed Glioblastoma: Current Evidence and Future Perspectives."
+     },
+     {
+      "pmid": "42643613",
+      "doi": "10.3389/fimmu.2026.1909191",
+      "title": "Rethinking PDAC: from immunological silence to therapeutic opportunity."
+     },
+     {
+      "pmid": "43105599",
+      "doi": "10.3389/fimmu.2026.2028689",
+      "title": "Microbial-origin and microbiota-mimic tumor antigens in cancer immunotherapy: from tumor-resident peptides to cross-reactive T-cell targets."
+     },
+     {
+      "pmid": null,
+      "doi": "10.64898/2026.11.08.26367556",
+      "title": "OVM-200, a recombinant overlapping peptide vaccine, breaks immune tolerance to survivin in patients with advanced solid tumours: a multicentre, open-label, dose-expansion, phase 1 study"
+     },
+     {
+      "pmid": "40933038",
+      "doi": "10.1093/noajnl/vdaf028",
+      "title": "Immunologic specificity in glioblastoma: Antigen discovery and translational implications."
+     }
+    ]
+   }
+  },
+  "ERBB2": {
+   "hgnc": {
+    "hgnc_id": "HGNC:3430",
+    "approved_symbol": "ERBB2",
+    "name": "erb-b2 receptor tyrosine kinase 2",
+    "prev_symbols": [
+     "NGL"
+    ],
+    "alias_symbols": [
+     "NEU",
+     "HER-2",
+     "CD340",
+     "HER2",
+     "c-ERB2",
+     "c-ERB-2",
+     "MLN-19",
+     "p185(erbB2)"
+    ]
+   },
+   "search_terms": [
+    "ERBB2",
+    "HER-2",
+    "CD340",
+    "HER2",
+    "c-ERB2",
+    "c-ERB-2",
+    "MLN-19",
+    "p185(erbB2)"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 3639,
+    "scanned": 100,
+    "verified": [
+     {
+      "nct_id": "NCT01376505",
+      "title": "Vaccine Therapy in Treating Patients With Metastatic Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "HER-2"
+     },
+     {
+      "nct_id": "NCT07290166",
+      "title": "A Phase II Study to Evaluate the Efficacy and Safety of Anti-HER2 Triple-targeted Drugs Combined With CDK4/6 Inhibitors in Neoadjuvant Therapy for ER-positive HER2-positive Breast Cancer Patients.",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT06992024",
+      "title": "Electroacupuncture Combined With Paclitaxel Protein-bound and PD-1 Antibody for Second-line Treatment of HER2 Negative, pMMR/MSS Advanced Gastric Cancer",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT03493854",
+      "title": "A Study to Evaluate the Pharmacokinetics, Efficacy, and Safety of Subcutaneous Administration of the Fixed-Dose Combination of Pertuzumab and Trastuzumab in Combination With Chemotherapy in Participants With HER2-Positive Early Breast Cancer",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT06452706",
+      "title": "The Clinical Trial of TQB2102 for Injection Against Human Epidermal Growth Factor Receptor 2 Negative Breast Cancer",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT05504707",
+      "title": "DecipHER Trial - DC1 Tx for Early-Stage TNBC and ER Low Positive Breast Cancer",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT06253494",
+      "title": "Pembrolizumab, Lenvatinib and IL-15 Superagonist N-803 in Combination With HER2 Targeting Autologous Dendritic Cell (AdHER2DC) Vaccine in Participants With Advanced or Metastatic Endometrial Cancer",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT07047443",
+      "title": "SHR-1811 Combined With Carboplatin in the Treatment of Advanced Breast Cancer With HER2 Expression",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT00367471",
+      "title": "Combination Of Lapatinib With Carboplatin, Paclitaxel, and With or Without Trastuzumab In Metastatic Breast Cancer.",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT06610825",
+      "title": "Castrate Resistant Prostate Cancer Enhertu Therapy",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT04965766",
+      "title": "Patritumab Deruxtecan (U3-1402) in Unresectable Locally Advanced or Metastatic Breast Cancer",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT07905001",
+      "title": "A Phase 1/1b Study of PRT13722 in Participants With Advanced HR+/HER2- Breast Cancer",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     },
+     {
+      "nct_id": "NCT04334330",
+      "title": "Palbociclib, Trastuzumab,Pyrotinib and Fulvestrant Treatment in Patients With Brain Metastasis From ER/PR Positive, HER-2 Positive Breast Cancer: A Multi-center, Prospective Study in China",
+      "matched_field": "intervention",
+      "matched_term": "HER2"
+     }
+    ],
+    "rejected_string_hits": 87
+   },
+   "literature": {
+    "query": "(\"ERBB2\" OR \"HER-2\" OR \"CD340\" OR \"HER2\" OR \"c-ERB2\" OR \"c-ERB-2\" OR \"MLN-19\" OR \"p185(erbB2)\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 74488,
+    "records": [
+     {
+      "pmid": "42958443",
+      "doi": "10.1186/s40164-026-00850-9",
+      "title": "HER2 in solid tumors: microenvironment features and multifaceted advances from mechanisms to clinical translation."
+     },
+     {
+      "pmid": "42919351",
+      "doi": "10.1186/s40164-026-00848-3",
+      "title": "Innovations and emerging trends in adoptive cell therapies for solid tumors: engineering strategies and clinical translation."
+     },
+     {
+      "pmid": "43090061",
+      "doi": "10.3390/biom16111672",
+      "title": "Precision Immunotherapy for Pediatric Medulloblastoma: Integrating Tumor Immune Microenvironment, Molecular Heterogeneity, and Cellular Therapy."
+     },
+     {
+      "pmid": "43087041",
+      "doi": "10.1186/s13045-026-01872-w",
+      "title": "Effective targeting of pediatric bone sarcoma cells by engineered CAR.HER2 T-cells."
+     },
+     {
+      "pmid": "42997744",
+      "doi": "10.1016/j.omta.2026.201865",
+      "title": "A dual-switch safety system enables safety controllability and high-efficiency enrichment for T cell immunotherapy."
+     },
+     {
+      "pmid": "42666206",
+      "doi": "10.3389/fonc.2026.1904492",
+      "title": "Precision immuno-oncology in NSCLC: integrating ADCs, therapeutic vaccines, and adoptive cell therapies for next-generation systemic treatment."
+     },
+     {
+      "pmid": "42870779",
+      "doi": "10.21037/tcr-2026-1627",
+      "title": "Cellular immunotherapy for lung cancer: current clinical evidence, translational challenges, and future perspectives: a narrative review."
+     },
+     {
+      "pmid": "43074093",
+      "doi": "10.1186/s40164-026-00838-5",
+      "title": "Immunomodulatory peptides for cancer therapy: mechanisms, applications, and precision immunotherapy."
+     },
+     {
+      "pmid": "42856948",
+      "doi": "10.1016/j.pccm.2026.08.002",
+      "title": "Adoptive cell therapy in lung cancer: progress, challenges, and prospects."
+     },
+     {
+      "pmid": "42320989",
+      "doi": "10.1136/jitc-2025-014656",
+      "title": "Advances in immunotherapies in ovarian cancer."
+     }
+    ]
+   }
+  },
+  "KRAS": {
+   "hgnc": {
+    "hgnc_id": "HGNC:6407",
+    "approved_symbol": "KRAS",
+    "name": "KRas proto-oncogene, GTPase",
+    "prev_symbols": [
+     "KRAS2"
+    ],
+    "alias_symbols": [
+     "KRAS1",
+     "K-Ras4B"
+    ]
+   },
+   "search_terms": [
+    "KRAS",
+    "KRAS2",
+    "KRAS1",
+    "K-Ras4B"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 626,
+    "scanned": 100,
+    "verified": [
+     {
+      "nct_id": "NCT06962254",
+      "title": "Imatinib and Trametinib for KRAS-mutated Solid Tumor",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06704724",
+      "title": "A Study to Learn About the Study Medicine PF-07985045 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Change in a Gene.",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06767046",
+      "title": "KRAS-Specific Autologous TCR-T Cell Therapy for KRAS Mutation in Advanced Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06770452",
+      "title": "HRS-4642 With Nimotuzumab and Chemotherapy for First-line Treatment of Advanced Pancreatic Cancer Patients",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT05631899",
+      "title": "CAR-DC Vaccine and ICIs in Local Advanced/Metastatic Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06403735",
+      "title": "A Phase I Clinical Study of QLC1101 in Patients With Advanced Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT03721120",
+      "title": "Evaluation of the Feasibility and Clinical Relevance of Liquid Biopsy in Patients With Suspicious Metastatic Lung Cancer",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06936644",
+      "title": "A Multicenter, Single-arm Phase II Study to Evaluate the Efficacy and Safety of Fulzerasib (IBI351) in Combination With Ivonescimab (AK-112) in First-line Treatment of Advanced or Metastatic Non-small Cell Lung Cancer Patients With KRAS G12C Mutation",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06484556",
+      "title": "T Cell Receptor Gene-Engineered T Cell Therapy Targeting KRAS Mutations in the Treatment of Subjects With Advanced Solid Tumor",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT07875920",
+      "title": "Phase 1 Study of NW-301V TCR-T Cells in Advanced Solid Tumors With KRAS G12V Mutation",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT05013216",
+      "title": "Mutant KRAS -Targeted Long Peptide Vaccine for Patients at High Risk of Developing Pancreatic Cancer",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT02448810",
+      "title": "Phase 2a Study of BAX69 and 5-FU/Leucovorin or Panitumumab Versus Standard of Care in Subjects With Metastatic Colorectal Cancer",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT03784014",
+      "title": "Molecular Profiling of Advanced Soft-tissue Sarcomas",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06577532",
+      "title": "Study of KRAS Neoantigen mRNA Vaccine (ABO2102) in Patients With KRAS -Mutated Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT05178888",
+      "title": "Adagrasib in Combination With Palbociclib in Patients With Advanced Solid Tumors (KRYSTAL-16)",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT04146298",
+      "title": "Mutant KRAS G12V-specific TCR Transduced T Cell Therapy for Advanced Pancreatic Cancer",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     },
+     {
+      "nct_id": "NCT06895031",
+      "title": "Study of JYP0015 in Patients With Advanced Solid Tumors Harboring Specific Mutations in RAS",
+      "matched_field": "intervention",
+      "matched_term": "KRAS"
+     }
+    ],
+    "rejected_string_hits": 83
+   },
+   "literature": {
+    "query": "(\"KRAS\" OR \"KRAS2\" OR \"KRAS1\" OR \"K-Ras4B\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 50981,
+    "records": [
+     {
+      "pmid": "42662135",
+      "doi": "10.3389/fmed.2026.1900701",
+      "title": "Biomarker-driven immunotherapy and adoptive cell therapy in recurrent pancreatic ductal adenocarcinoma."
+     },
+     {
+      "pmid": "42870779",
+      "doi": "10.21037/tcr-2026-1627",
+      "title": "Cellular immunotherapy for lung cancer: current clinical evidence, translational challenges, and future perspectives: a narrative review."
+     },
+     {
+      "pmid": "42643613",
+      "doi": "10.3389/fimmu.2026.1909191",
+      "title": "Rethinking PDAC: from immunological silence to therapeutic opportunity."
+     },
+     {
+      "pmid": "42558893",
+      "doi": "10.3389/fmed.2026.1906283",
+      "title": "Targeting molecular residual disease and immune escape in colorectal cancer recurrence: biomarker-guided immunotherapy and cell therapies."
+     },
+     {
+      "pmid": "43028128",
+      "doi": "10.3390/ijms27219882",
+      "title": "Biomarkers for Cancer Immunotherapy: Advances, Challenges, and Clinical Applications."
+     },
+     {
+      "pmid": "42666206",
+      "doi": "10.3389/fonc.2026.1904492",
+      "title": "Precision immuno-oncology in NSCLC: integrating ADCs, therapeutic vaccines, and adoptive cell therapies for next-generation systemic treatment."
+     },
+     {
+      "pmid": "42985157",
+      "doi": "10.3389/fcell.2026.1968508",
+      "title": "Progress in research on the use of induced pluripotent stem cells in tumor prevention, therapy, and tumor modeling."
+     },
+     {
+      "pmid": "42919351",
+      "doi": "10.1186/s40164-026-00848-3",
+      "title": "Innovations and emerging trends in adoptive cell therapies for solid tumors: engineering strategies and clinical translation."
+     },
+     {
+      "pmid": "42856948",
+      "doi": "10.1016/j.pccm.2026.08.002",
+      "title": "Adoptive cell therapy in lung cancer: progress, challenges, and prospects."
+     },
+     {
+      "pmid": "42953524",
+      "doi": "10.3389/fimmu.2026.1969637",
+      "title": "Advances in immunotherapy for gastrointestinal malignancies."
+     }
+    ]
+   }
+  },
+  "EGFR": {
+   "hgnc": {
+    "hgnc_id": "HGNC:3236",
+    "approved_symbol": "EGFR",
+    "name": "epidermal growth factor receptor",
+    "prev_symbols": [
+     "ERBB"
+    ],
+    "alias_symbols": [
+     "ERBB1",
+     "ERRP"
+    ]
+   },
+   "search_terms": [
+    "EGFR",
+    "ERBB",
+    "ERBB1",
+    "ERRP"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 2433,
+    "scanned": 100,
+    "verified": [
+     {
+      "nct_id": "NCT07633873",
+      "title": "SYS6010 Combined With Enlonstobart Versus Immunotherapy+ Platinum-based Chemotherapy for Patients With PD-L1-Positive Locally Advanced or Metastatic NSCLC（SYNSTAR 04）",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT06704724",
+      "title": "A Study to Learn About the Study Medicine PF-07985045 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Change in a Gene.",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT05698264",
+      "title": "A Pilot Study to Understand the Impact of Therapy With Tumour Treating Fields (TTFields) in NSCLC",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT05534113",
+      "title": "Envafolimab Immunotherapy After ctDNA EGFR Clearance by Treatment With Almonertinib in EGFR-Mutant, PD-LI Positive NSCLC",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT00367471",
+      "title": "Combination Of Lapatinib With Carboplatin, Paclitaxel, and With or Without Trastuzumab In Metastatic Breast Cancer.",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT07544992",
+      "title": "Locoregional Administration of Genetically Engineered Cells (EGFR/IL13Rα2 Pool-CAR T Cells) for the Treatment of Recurrent or Progressive High-Grade Gliomas",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT05150457",
+      "title": "Safety and Preliminary Efficacy of BNA035 in Patients With Advanced Solid Tumors",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT00385996",
+      "title": "Pilot Study of Preoperative Tarceva (Erlotinib) for Stages I/II Non-Small Cell Lung Cancer",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT07768189",
+      "title": "A Study to Evaluate CRB-701 Compared to Investigator's Choice Therapy in Previously Treated Oropharyngeal Squamous Cell Carcinoma",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT03713372",
+      "title": "Safety and Efficacy of SCT200 in Head and Neck Squamous Cell Carcinoma",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT06585059",
+      "title": "Clinical Trial of TQB2928 in Combination With a Third-Generation Epidermal Growth Factor Receptor (EGFR) Tyrosine Kinase Inhibitor (TKI) in Patients With Advanced Non-Small Cell Lung Cancers",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT03874741",
+      "title": "SCT200 Plus Platinum-based Chemotherapy in Head and Neck Squamous Cell Carcinoma",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT02769286",
+      "title": "Osimertinib in First and Second Line Treatment of NSCLC Harboring EGFR Mutations From Circulating Tumor DNA",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     },
+     {
+      "nct_id": "NCT02764593",
+      "title": "Safety Testing of Adding Nivolumab to Chemotherapy in Patients With Intermediate and High-Risk Local-Regionally Advanced Head and Neck Cancer",
+      "matched_field": "intervention",
+      "matched_term": "EGFR"
+     }
+    ],
+    "rejected_string_hits": 86
+   },
+   "literature": {
+    "query": "(\"EGFR\" OR \"ERBB\" OR \"ERBB1\" OR \"ERRP\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 109087,
+    "records": [
+     {
+      "pmid": "42870779",
+      "doi": "10.21037/tcr-2026-1627",
+      "title": "Cellular immunotherapy for lung cancer: current clinical evidence, translational challenges, and future perspectives: a narrative review."
+     },
+     {
+      "pmid": "43090061",
+      "doi": "10.3390/biom16111672",
+      "title": "Precision Immunotherapy for Pediatric Medulloblastoma: Integrating Tumor Immune Microenvironment, Molecular Heterogeneity, and Cellular Therapy."
+     },
+     {
+      "pmid": "42666206",
+      "doi": "10.3389/fonc.2026.1904492",
+      "title": "Precision immuno-oncology in NSCLC: integrating ADCs, therapeutic vaccines, and adoptive cell therapies for next-generation systemic treatment."
+     },
+     {
+      "pmid": "43028128",
+      "doi": "10.3390/ijms27219882",
+      "title": "Biomarkers for Cancer Immunotherapy: Advances, Challenges, and Clinical Applications."
+     },
+     {
+      "pmid": "42919351",
+      "doi": "10.1186/s40164-026-00848-3",
+      "title": "Innovations and emerging trends in adoptive cell therapies for solid tumors: engineering strategies and clinical translation."
+     },
+     {
+      "pmid": "43097191",
+      "doi": "10.1007/s11060-026-05891-y",
+      "title": "The immune landscape of chordoma and opportunities for immunotherapy."
+     },
+     {
+      "pmid": "42742207",
+      "doi": "10.1080/1750743x.2026.2728525",
+      "title": "From receptor biology to therapy: importance of different EGFR mutations in the development of targeted cancer therapies."
+     },
+     {
+      "pmid": "42856948",
+      "doi": "10.1016/j.pccm.2026.08.002",
+      "title": "Adoptive cell therapy in lung cancer: progress, challenges, and prospects."
+     },
+     {
+      "pmid": "42819770",
+      "doi": "10.3389/fimmu.2026.1889279",
+      "title": "mRNA processing in cancer immunotherapy: emerging targets, resistance mechanisms, and therapeutic opportunities."
+     },
+     {
+      "pmid": "42985157",
+      "doi": "10.3389/fcell.2026.1968508",
+      "title": "Progress in research on the use of induced pluripotent stem cells in tumor prevention, therapy, and tumor modeling."
+     }
+    ]
+   }
+  },
+  "H3-3A": {
+   "hgnc": {
+    "hgnc_id": "HGNC:4764",
+    "approved_symbol": "H3-3A",
+    "name": "H3.3 histone A",
+    "prev_symbols": [
+     "H3F3",
+     "H3F3A"
+    ],
+    "alias_symbols": [
+     "H3.3A"
+    ]
+   },
+   "search_terms": [
+    "H3-3A",
+    "H3F3",
+    "H3F3A",
+    "H3.3A",
+    "H3.3K27M",
+    "H3.3 K27M",
+    "H3K27M"
+   ],
+   "curated_terms": [
+    "H3.3K27M",
+    "H3.3 K27M",
+    "H3K27M"
+   ],
+   "trials": {
+    "api_total": 12,
+    "scanned": 12,
+    "verified": [
+     {
+      "nct_id": "NCT05478837",
+      "title": "Genetically Modified Cells (KIND T Cells) for the Treatment of HLA-A*0201-Positive Patients With H3.3K27M-Mutated Glioma",
+      "matched_field": "intervention",
+      "matched_term": "H3.3K27M"
+     },
+     {
+      "nct_id": "NCT02717455",
+      "title": "Trial of Panobinostat in Children With Diffuse Intrinsic Pontine Glioma",
+      "matched_field": "intervention",
+      "matched_term": "H3K27M"
+     },
+     {
+      "nct_id": "NCT07501156",
+      "title": "H3K27M-specific Immune Effector Cells Targeting DMG/DIPG",
+      "matched_field": "intervention",
+      "matched_term": "H3K27M"
+     },
+     {
+      "nct_id": "NCT07306299",
+      "title": "A Phase I Clinical Trial of a mRNA Vaccine for Recurrent or Progressive High-grade Glioma",
+      "matched_field": "intervention",
+      "matched_term": "H3.3K27M"
+     },
+     {
+      "nct_id": "NCT04808245",
+      "title": "A MultIceNTER Phase I Peptide VaCcine Trial for the Treatment of H3-Mutated Gliomas",
+      "matched_field": "intervention",
+      "matched_term": "H3K27M"
+     }
+    ],
+    "rejected_string_hits": 7
+   },
+   "literature": {
+    "query": "(\"H3-3A\" OR \"H3F3\" OR \"H3F3A\" OR \"H3.3A\" OR \"H3.3K27M\" OR \"H3.3 K27M\" OR \"H3K27M\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 3092,
+    "records": [
+     {
+      "pmid": "43058379",
+      "doi": "10.1007/s00381-026-07530-3",
+      "title": "Molecular diagnostics and liquid biopsy approaches in diffuse midline glioma: an update and literature review."
+     },
+     {
+      "pmid": "42656813",
+      "doi": "10.1016/j.omtn.2026.103040",
+      "title": "Exon-skipping antisense oligonucleotides for H3.3K27M-altered diffuse midline glioma therapy."
+     },
+     {
+      "pmid": "42588630",
+      "doi": "10.3390/cancers18152411",
+      "title": "Immunotherapy for Diffuse Midline Glioma: From Preclinical Modeling to Clinical Translation."
+     },
+     {
+      "pmid": "41629217",
+      "doi": "10.1093/neuonc/noag014",
+      "title": "Deciphering the tumor microenvironment and role of immunotherapy in diffuse midline glioma: A scoping review."
+     },
+     {
+      "pmid": "42882837",
+      "doi": "10.3390/cancers18193142",
+      "title": "H3K27M Mutation Modulates the Antigenic Landscape in Diffuse Midline Glioma."
+     },
+     {
+      "pmid": "41460355",
+      "doi": "10.1007/s11060-025-05347-9",
+      "title": "Adaptive immunotherapeutic paradigms in diffuse midline glioma: integrating epigenetic reprogramming, neuron-glioma interactions, and tumor microenvironment modulation."
+     },
+     {
+      "pmid": "42059004",
+      "doi": "10.1093/noajnl/vdaf008",
+      "title": "A new hope: Clinical advances in targeted therapies for pediatric diffuse midline glioma."
+     },
+     {
+      "pmid": "42985157",
+      "doi": "10.3389/fcell.2026.1968508",
+      "title": "Progress in research on the use of induced pluripotent stem cells in tumor prevention, therapy, and tumor modeling."
+     },
+     {
+      "pmid": "42613493",
+      "doi": "10.1186/s43046-026-00394-3",
+      "title": "Nanotechnology-based immunotherapy: integrating Artificial Intelligence (AI) with current strategies in combating brain cancer disease."
+     },
+     {
+      "pmid": "43090061",
+      "doi": "10.3390/biom16111672",
+      "title": "Precision Immunotherapy for Pediatric Medulloblastoma: Integrating Tumor Immune Microenvironment, Molecular Heterogeneity, and Cellular Therapy."
+     }
+    ]
+   }
+  },
+  "KRT3": {
+   "hgnc": {
+    "hgnc_id": "HGNC:6440",
+    "approved_symbol": "KRT3",
+    "name": "keratin 3",
+    "prev_symbols": [],
+    "alias_symbols": [
+     "CK3",
+     "K3"
+    ]
+   },
+   "search_terms": [
+    "KRT3"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 0,
+    "scanned": 0,
+    "verified": [],
+    "rejected_string_hits": 0
+   },
+   "literature": {
+    "query": "(\"KRT3\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 111,
+    "records": [
+     {
+      "pmid": "42312281",
+      "doi": "10.4103/jiaps.jiaps_288_25",
+      "title": "Expanding the Genetic Blueprint of Wilms Tumor: An Account of 71 Novel Variants across 16 Genes with Novel Implications for Wilms Tumor Pathogenesis."
+     },
+     {
+      "pmid": "42591770",
+      "doi": "10.21037/tcr-2026-0435",
+      "title": "A multi-omics integration of bulk and single-cell transcriptomics identifies and validates a 16-gene epithelial-mesenchymal transition prognostic signature in tongue squamous cell carcinoma."
+     },
+     {
+      "pmid": "42041682",
+      "doi": "10.3390/dj14040228",
+      "title": "A Pan-Cancer Transcriptomic Signature for Conserved Molecular Programs Underlying Premalignant-Malignant Progression Across Common Carcinomas."
+     },
+     {
+      "pmid": "42729070",
+      "doi": "10.21037/tau-2026-0461",
+      "title": "Systematic characterization of neurotransmitter receptor dysregulation identifies a neural-related prognostic signature associated with biochemical recurrence in prostate cancer."
+     },
+     {
+      "pmid": "41234877",
+      "doi": "10.21037/tcr-2025-779",
+      "title": "Integrative analysis identified &lt;i&gt;THBS1&lt;/i&gt; as a key prognostic biomarker with therapeutic vulnerability in patients with laryngeal cancer."
+     },
+     {
+      "pmid": "41576010",
+      "doi": "10.1371/journal.pone.0340425",
+      "title": "Persistent foot-and-mouth disease virus infection of the bovine nasopharynx is associated with suppression of innate and cellular immunity."
+     },
+     {
+      "pmid": "42458520",
+      "doi": "10.1186/s12967-026-08606-z",
+      "title": "Heterogeneity characterization and therapeutic marker discovery of endometrial carcinoma using GeoMXT™ digital spatial profiling."
+     },
+     {
+      "pmid": "39441216",
+      "doi": "10.1007/s00432-024-06001-z",
+      "title": "Single-cell omics and machine learning integration to develop a polyamine metabolism-based risk score model in breast cancer patients."
+     },
+     {
+      "pmid": "42649169",
+      "doi": "10.1038/s41467-026-76048-8",
+      "title": "Cross-species comparative spatial transcriptomics of hair follicle-T cell interactions identifies conserved drivers of cutaneous lupus erythematosus skin disease and associated hair loss."
+     },
+     {
+      "pmid": "41428679",
+      "doi": "10.1371/journal.pone.0339558",
+      "title": "Identification of diagnostic and prognostic biomarkers for tuberculosis based on plasma proteomics."
+     }
+    ]
+   }
+  },
+  "MRPL10": {
+   "hgnc": {
+    "hgnc_id": "HGNC:14055",
+    "approved_symbol": "MRPL10",
+    "name": "mitochondrial ribosomal protein L10",
+    "prev_symbols": [],
+    "alias_symbols": [
+     "RPML8",
+     "MRP-L8",
+     "L10MT",
+     "MRP-L10",
+     "MRPL8",
+     "MGC17973",
+     "uL10m"
+    ]
+   },
+   "search_terms": [
+    "MRPL10",
+    "RPML8",
+    "MRP-L8",
+    "L10MT",
+    "MRP-L10",
+    "MRPL8",
+    "MGC17973",
+    "uL10m"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 0,
+    "scanned": 0,
+    "verified": [],
+    "rejected_string_hits": 0
+   },
+   "literature": {
+    "query": "(\"MRPL10\" OR \"RPML8\" OR \"MRP-L8\" OR \"L10MT\" OR \"MRP-L10\" OR \"MRPL8\" OR \"MGC17973\" OR \"uL10m\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 58,
+    "records": [
+     {
+      "pmid": "41766854",
+      "doi": "10.3389/fimmu.2026.1795868",
+      "title": "Editorial: Mechanisms and therapeutic opportunities of T-cell impairment in cancer immunity and immunotherapy."
+     },
+     {
+      "pmid": "39575251",
+      "doi": "10.3389/fimmu.2024.1487966",
+      "title": "Integrated analysis of single-cell, spatial and bulk RNA-sequencing identifies a cell-death signature for predicting the outcomes of head and neck cancer."
+     },
+     {
+      "pmid": "41112295",
+      "doi": "10.3389/fimmu.2025.1666121",
+      "title": "Integrated multi-omics analysis reveals a glycolytic signature that predicts pan-cancer immune checkpoint inhibitor response and LDHA as a combinatorial target in fumarate hydratase-deficient renal cell carcinoma."
+     },
+     {
+      "pmid": "41899633",
+      "doi": "10.3390/cancers18061032",
+      "title": "A Mitochondrial Plasma Proteomic Signature Identifies Metastatic Chromophobe Renal Cell Carcinoma."
+     },
+     {
+      "pmid": "42874925",
+      "doi": "10.1016/j.jbc.2026.113645",
+      "title": "Short-term methionine starvation reshapes diurnal hepatic m6A RNA methylation."
+     },
+     {
+      "pmid": "41399509",
+      "doi": "10.1016/j.isci.2025.114052",
+      "title": "MRPL37 promotes hepatocellular carcinoma progression through modulating mitochondrial energy metabolism."
+     },
+     {
+      "pmid": "38626769",
+      "doi": "10.1016/j.xcrm.2024.101516",
+      "title": "Neoantigen-targeted dendritic cell vaccination in lung cancer patients induces long-lived T cells exhibiting the full differentiation spectrum."
+     },
+     {
+      "pmid": "42828105",
+      "doi": "10.3892/ol.2026.15871",
+      "title": "Methyltransferase-like 7B promotes M2-like macrophage polarization in lung adenocarcinoma via upregulating human epidermal growth factor receptor 3 expression and secretion."
+     },
+     {
+      "pmid": "39354291",
+      "doi": "10.1007/s10555-024-10216-4",
+      "title": "Mitochondrial ribosomal proteins in metastasis and their potential use as prognostic and therapeutic targets."
+     },
+     {
+      "pmid": "40371222",
+      "doi": "10.3389/fonc.2025.1586137",
+      "title": "Mitochondrial ribosomal proteins: potential targets for cancer prognosis and therapy."
+     }
+    ]
+   }
+  },
+  "ZC3H3": {
+   "hgnc": {
+    "hgnc_id": "HGNC:28972",
+    "approved_symbol": "ZC3H3",
+    "name": "zinc finger CCCH-type containing 3",
+    "prev_symbols": [
+     "ZC3HDC3"
+    ],
+    "alias_symbols": [
+     "KIAA0150"
+    ]
+   },
+   "search_terms": [
+    "ZC3H3",
+    "ZC3HDC3",
+    "KIAA0150"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 0,
+    "scanned": 0,
+    "verified": [],
+    "rejected_string_hits": 0
+   },
+   "literature": {
+    "query": "(\"ZC3H3\" OR \"ZC3HDC3\" OR \"KIAA0150\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 71,
+    "records": [
+     {
+      "pmid": "41815123",
+      "doi": "10.21037/tcr-2025-1417",
+      "title": "Identification of immune-related targets of N6-methyladenosine regulators in hepatocellular carcinoma via RNA-seq analysis."
+     },
+     {
+      "pmid": "40958857",
+      "doi": "10.3389/fonc.2025.1611007",
+      "title": "Interactions between ALKBH5 and reader proteins in tumors: functions and molecular mechanisms."
+     },
+     {
+      "pmid": "40787250",
+      "doi": "10.1016/j.bbrep.2025.102181",
+      "title": "Identification of immune escape-related prognostic genes and immune infiltration analysis in hepatocellular carcinoma based on bioinformatics."
+     },
+     {
+      "pmid": "41554923",
+      "doi": "10.1038/s41598-026-35712-1",
+      "title": "Correlations of m6A methylation-related mRNAs with thyroid cancer."
+     },
+     {
+      "pmid": "37189064",
+      "doi": "10.1186/s12885-023-10904-4",
+      "title": "ARHGAP39 is a prognostic biomarker involved in immune infiltration in breast cancer."
+     },
+     {
+      "pmid": "36439494",
+      "doi": "10.3389/fonc.2022.941868",
+      "title": "Characterization of genomic alterations and neoantigens and analysis of immune infiltration identified therapeutic and prognostic biomarkers in adenocarcinoma at the gastroesophageal junction."
+     },
+     {
+      "pmid": "40102844",
+      "doi": "10.1186/s12935-025-03743-9",
+      "title": "Integrated analysis reveals an immune evasion prognostic signature for predicting the overall survival in patients with hepatocellular carcinoma."
+     },
+     {
+      "pmid": "35799605",
+      "doi": "10.1155/2022/7257738",
+      "title": "A Risk Model Based on Sorafenib-Response Target Genes Predicts the Prognosis of Patients with HCC."
+     },
+     {
+      "pmid": "38342956",
+      "doi": "10.1038/s41598-024-54255-x",
+      "title": "Pan-cancer analysis reveals potential immunological and prognostic roles of METTL7A in human cancers."
+     },
+     {
+      "pmid": "38966069",
+      "doi": "10.3389/fonc.2024.1402126",
+      "title": "The two-faced role of RNA methyltransferase METTL3 on cellular response to cisplatin in head and neck squamous cell carcinoma <i>in vitro</i> model."
+     }
+    ]
+   }
+  },
+  "EVI2B": {
+   "hgnc": {
+    "hgnc_id": "HGNC:3500",
+    "approved_symbol": "EVI2B",
+    "name": "ecotropic viral integration site 2B",
+    "prev_symbols": [],
+    "alias_symbols": [
+     "D17S376",
+     "EVDB",
+     "CD361"
+    ]
+   },
+   "search_terms": [
+    "EVI2B",
+    "D17S376",
+    "EVDB",
+    "CD361"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 0,
+    "scanned": 0,
+    "verified": [],
+    "rejected_string_hits": 0
+   },
+   "literature": {
+    "query": "(\"EVI2B\" OR \"D17S376\" OR \"EVDB\" OR \"CD361\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 225,
+    "records": [
+     {
+      "pmid": "41510116",
+      "doi": "10.21037/tcr-2025-1491",
+      "title": "Development and validation of a novel prognostic signature for osteosarcoma."
+     },
+     {
+      "pmid": "42292421",
+      "doi": "10.3389/fimmu.2026.1818745",
+      "title": "Metabolic-immune crosstalk in osteosarcoma: mechanisms and therapeutic opportunities."
+     },
+     {
+      "pmid": "42681665",
+      "doi": "10.1186/s40364-026-00974-4",
+      "title": "Mechanisms, optimization strategies, and salvage options for CAR-T cell therapy."
+     },
+     {
+      "pmid": "42711333",
+      "doi": "10.1038/s41392-026-03001-y",
+      "title": "Disulfidptosis: molecular mechanisms and therapeutic targets."
+     },
+     {
+      "pmid": "40665393",
+      "doi": "10.1186/s13073-025-01503-y",
+      "title": "Utilizing genomics to identify novel immunotherapeutic targets in multiple myeloma high-risk subgroups."
+     },
+     {
+      "pmid": "42136656",
+      "doi": "10.3389/fimmu.2026.1826584",
+      "title": "Multiple roles of MicroRNAs in melanoma: biomarkers for diagnosis, prognosis, and treatment prediction."
+     },
+     {
+      "pmid": "36311892",
+      "doi": "10.15698/cst2022.11.273",
+      "title": "Unraveling the surface proteomic profile of multiple myeloma to reveal new immunotherapeutic targets and markers of drug resistance."
+     },
+     {
+      "pmid": "39911380",
+      "doi": "10.3389/fimmu.2025.1548527",
+      "title": "Progress in immune microenvironment, immunotherapy and prognostic biomarkers in pediatric osteosarcoma."
+     },
+     {
+      "pmid": "40867277",
+      "doi": "10.3390/cancers17162648",
+      "title": "Confronting Melanoma Radioresistance: Mechanisms and Therapeutic Strategies."
+     },
+     {
+      "pmid": "36511103",
+      "doi": "10.1177/15353702221142607",
+      "title": "Analysis of scRNA-seq and bulk RNA-seq demonstrates the effects of EVI2B or CD361 on CD8<sup>+</sup> T cells in osteosarcoma."
+     }
+    ]
+   }
+  },
+  "H1-1": {
+   "hgnc": {
+    "hgnc_id": "HGNC:4715",
+    "approved_symbol": "H1-1",
+    "name": "H1.1 linker histone, cluster member",
+    "prev_symbols": [
+     "H1F1",
+     "HIST1H1A"
+    ],
+    "alias_symbols": [
+     "H1.1",
+     "H1a"
+    ]
+   },
+   "search_terms": [
+    "H1-1",
+    "H1F1",
+    "HIST1H1A",
+    "H1.1"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 2,
+    "scanned": 2,
+    "verified": [],
+    "rejected_string_hits": 2
+   },
+   "literature": {
+    "query": "(\"H1-1\" OR \"H1F1\" OR \"HIST1H1A\" OR \"H1.1\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 547,
+    "records": [
+     {
+      "pmid": "43013135",
+      "doi": "10.1007/s00401-026-03116-0",
+      "title": "Measles-like hypermutation of a Newcastle disease virus drives fatal encephalitis during BCMA × CD3 T-cell-redirecting immunotherapy."
+     },
+     {
+      "pmid": "41020262",
+      "doi": "10.1016/j.omtm.2025.101586",
+      "title": "CAR T cell engineering impacts antigen-independent activation and co-inhibition."
+     },
+     {
+      "pmid": "41881100",
+      "doi": "10.1016/j.exphem.2026.105424",
+      "title": "A roadmap for systematic humanization of a chimeric antigen receptor: preclinical validation of a humanized CD22 scFv as a model."
+     },
+     {
+      "pmid": null,
+      "doi": "10.1101/2025.01.20.631849",
+      "title": "CAR T cell engineering impacts antigen-independent activation and co-inhibition"
+     },
+     {
+      "pmid": "40316304",
+      "doi": "10.1136/jitc-2024-011351",
+      "title": "Selection of therapeutically effective T-cell receptors from the diverse tumor-bearing repertoire."
+     },
+     {
+      "pmid": "41635857",
+      "doi": "10.3389/fimmu.2025.1750890",
+      "title": "Ginkgo biloba extract suppresses hepatocellular carcinoma progression by inhibiting the recruitment of myeloid-derived suppressor cells through reduced CXCL1 secretion via SRC downregulation."
+     },
+     {
+      "pmid": "42564398",
+      "doi": "10.3389/fimmu.2026.1870828",
+      "title": "Barrier-to-Autointegration Factor 1: a key regulator of nuclear envelope integrity, genome stability, and disease progression."
+     },
+     {
+      "pmid": "41614924",
+      "doi": "10.3390/cimb48010094",
+      "title": "Ensemble Machine Learning on Bulk RNA-Seq Identifies 17-Gene Signature Predicting Neoadjuvant Chemotherapy Response in Breast Cancer."
+     },
+     {
+      "pmid": "41545500",
+      "doi": "10.1038/s41698-025-01243-7",
+      "title": "Spatial transcriptomics reveals molecular heterogeneity and subtype-specific therapeutic targets in small cell lung cancer."
+     },
+     {
+      "pmid": "42820867",
+      "doi": "10.1080/17501911.2026.2740944",
+      "title": "The role of linker histone H1.2 in tumor progression, resistance, and clinical translation."
+     }
+    ]
+   }
+  },
+  "RADX": {
+   "hgnc": {
+    "hgnc_id": "HGNC:25486",
+    "approved_symbol": "RADX",
+    "name": "RPA1 related single stranded DNA binding protein, X-linked",
+    "prev_symbols": [
+     "CXorf57"
+    ],
+    "alias_symbols": [
+     "FLJ14191",
+     "FLJ10178"
+    ]
+   },
+   "search_terms": [
+    "RADX",
+    "CXorf57",
+    "FLJ14191",
+    "FLJ10178"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 0,
+    "scanned": 0,
+    "verified": [],
+    "rejected_string_hits": 0
+   },
+   "literature": {
+    "query": "(\"RADX\" OR \"CXorf57\" OR \"FLJ14191\" OR \"FLJ10178\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 329,
+    "records": [
+     {
+      "pmid": "41673718",
+      "doi": "10.1186/s13045-026-01780-z",
+      "title": "The distinct roles of ROS in tumor immunity: from mechanisms to immunotherapeutic applications."
+     },
+     {
+      "pmid": "42840183",
+      "doi": "10.34133/cancomm.0052",
+      "title": "The Five-Decade Journey of Small Cell Lung Cancer."
+     },
+     {
+      "pmid": "42421901",
+      "doi": "10.21147/j.issn.1000-9604.2026.03.07",
+      "title": "Breakthroughs in malignancy therapy: New advances and emerging trends in renal cell carcinoma."
+     },
+     {
+      "pmid": "41425703",
+      "doi": "10.32604/or.2025.067824",
+      "title": "Immune Checkpoint Inhibitors Combined with Oncolytic Virotherapy: Synergy, Heterogeneity, and Safety in Cancer Treatment."
+     },
+     {
+      "pmid": "41375064",
+      "doi": "10.3390/cancers17233863",
+      "title": "Circulating Biomarkers and Targeted Therapy in Pleural Mesothelioma."
+     },
+     {
+      "pmid": "42228408",
+      "doi": "10.1111/imm.70155",
+      "title": "Immunological Reprogramming by Radiation Therapy: Implications for Precision Cancer Treatment."
+     },
+     {
+      "pmid": "42180878",
+      "doi": "10.21037/tcr-2026-1-0258",
+      "title": "PARP inhibitors in the treatment of ovarian cancer: a narrative review."
+     },
+     {
+      "pmid": "43091953",
+      "doi": "10.3390/ijms272210331",
+      "title": "Mechanisms of PARP Inhibitor Resistance and Potential Therapeutic Strategies in Breast Cancer."
+     },
+     {
+      "pmid": "42510138",
+      "doi": "10.3390/diagnostics16142275",
+      "title": "When Usability Isn't Enough: Understanding Rural Challenges in Respiratory Virus Test Interpretation."
+     },
+     {
+      "pmid": "42467784",
+      "doi": "10.1126/sciadv.aee5738",
+      "title": "Fibroblast-specific ablation of MHC-I antigen presentation via the IGF2 axis cripples CD8&lt;sup&gt;+&lt;/sup&gt; T cell surveillance in lung cancer."
+     }
+    ]
+   }
+  },
+  "PIWIL2": {
+   "hgnc": {
+    "hgnc_id": "HGNC:17644",
+    "approved_symbol": "PIWIL2",
+    "name": "piwi like RNA-mediated gene silencing 2",
+    "prev_symbols": [],
+    "alias_symbols": [
+     "HILI",
+     "FLJ10351",
+     "Mili",
+     "CT80"
+    ]
+   },
+   "search_terms": [
+    "PIWIL2",
+    "HILI",
+    "FLJ10351",
+    "Mili",
+    "CT80"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 1,
+    "scanned": 1,
+    "verified": [],
+    "rejected_string_hits": 1
+   },
+   "literature": {
+    "query": "(\"PIWIL2\" OR \"HILI\" OR \"FLJ10351\" OR \"Mili\" OR \"CT80\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 1181,
+    "records": [
+     {
+      "pmid": "43001886",
+      "doi": "10.1080/15592294.2026.2758456",
+      "title": "Interplay between epigenetic alterations and piRNA expression in cancer development."
+     },
+     {
+      "pmid": "42753002",
+      "doi": "10.1155/jimr/8131644",
+      "title": "Cancer-Testis Antigens in Immuno Oncology Mechanisms Therapeutic Strategies and Clinical Perspectives."
+     },
+     {
+      "pmid": "42595868",
+      "doi": "10.1038/s12276-026-01806-z",
+      "title": "Neural regulation of tumor immunity: emerging opportunities to enhance cancer immunotherapy."
+     },
+     {
+      "pmid": "42402549",
+      "doi": "10.1186/s12014-026-09621-4",
+      "title": "Inverse co-variation of circulating PIWIL2 and PIWIL4 in gastric adenocarcinoma: an exploratory ELISA-based study."
+     },
+     {
+      "pmid": "42258089",
+      "doi": "10.1007/s12672-026-05391-5",
+      "title": "Landscape and biogenesis of piRNAs in HBV-associated hepatocarcinogenesis: from repetitive elements to oncogenic circuits."
+     },
+     {
+      "pmid": "42426902",
+      "doi": "10.1186/s13045-026-01828-0",
+      "title": "Cancer stem cell plasticity: mechanisms, immune microenvironment crosstalk, and therapeutic implications."
+     },
+     {
+      "pmid": "42852637",
+      "doi": "10.3892/ijo.2026.5946",
+      "title": "Comprehensive landscape and future perspectives of PIWI‑interacting RNAs in cancer (Review)."
+     },
+     {
+      "pmid": "42253754",
+      "doi": "10.1016/j.gendis.2025.101854",
+      "title": "Unraveling the role of PIWI/piRNAs in stem cell therapy: Epigenetic mechanisms and therapeutic potentials."
+     },
+     {
+      "pmid": "38896069",
+      "doi": "10.1002/iid3.1284",
+      "title": "The potential value of cancer-testis antigens in ovarian cancer: Prognostic markers and targets for immunotherapy."
+     },
+     {
+      "pmid": "40729068",
+      "doi": "10.31557/apjcp.2025.26.7.2467",
+      "title": "Decreased Expression Levels Of PIWIL2, PIWIL3 and PIWIL4 Are Associated with Poor Prognosis and Worse Survival in Bladder Cancer Patients."
+     }
+    ]
+   }
+  },
+  "MAGEB2": {
+   "hgnc": {
+    "hgnc_id": "HGNC:6809",
+    "approved_symbol": "MAGEB2",
+    "name": "MAGE family member B2",
+    "prev_symbols": [],
+    "alias_symbols": [
+     "DAM6",
+     "MAGE-XP-2",
+     "MGC26438",
+     "CT3.2"
+    ]
+   },
+   "search_terms": [
+    "MAGEB2",
+    "DAM6",
+    "MAGE-XP-2",
+    "MGC26438",
+    "CT3.2"
+   ],
+   "curated_terms": [],
+   "trials": {
+    "api_total": 0,
+    "scanned": 0,
+    "verified": [],
+    "rejected_string_hits": 0
+   },
+   "literature": {
+    "query": "(\"MAGEB2\" OR \"DAM6\" OR \"MAGE-XP-2\" OR \"MGC26438\" OR \"CT3.2\") AND (vaccine OR \"T cell\" OR CAR OR TCR OR immunotherapy) AND (cancer OR tumor)",
+    "hit_count": 234,
+    "records": [
+     {
+      "pmid": "41719158",
+      "doi": "10.1158/2326-6066.cir-25-1016",
+      "title": "Potent Cytotoxic Tumor-Infiltrating Lymphocytes Can Be Generated from Immune-Excluded Chondrosarcomas Using Regulatable Membrane-Bound IL15."
+     },
+     {
+      "pmid": "40158059",
+      "doi": "10.1038/s41698-025-00886-w",
+      "title": "Multi-omics in immunotherapy research for HNSCC: present situation and future perspectives."
+     },
+     {
+      "pmid": "41129177",
+      "doi": "10.1001/jamaoto.2025.3563",
+      "title": "Multiomic Selection of Cancer-Testis Antigens as Precision Immuno-oncologic Targets in Head and Neck Cancer."
+     },
+     {
+      "pmid": "42121790",
+      "doi": "10.3390/ani16091374",
+      "title": "A Novel Recombinant MAGE-B10-HSP110 Fusion Protein Enhances Innate and Adaptive Immune Responses in Mice: A Potential Vaccine Candidate for Canine Mammary Tumors."
+     },
+     {
+      "pmid": "39472405",
+      "doi": "10.1007/s12672-024-01449-4",
+      "title": "Unveiling the significance of cancer-testis antigens and their implications for immunotherapy in glioma."
+     },
+     {
+      "pmid": "41292152",
+      "doi": "10.1111/cas.70281",
+      "title": "Tumor Microenvironments in Malignant Ovarian Germ Cell Tumors: MHC Class I Loss and T-Cell Exhaustion in Dysgerminoma."
+     },
+     {
+      "pmid": "42105013",
+      "doi": "10.1007/s00262-026-04408-w",
+      "title": "Cabozantinib and atezolizumab for recurrent or metastatic esophageal squamous cell carcinoma after platinum-based chemotherapy failure: a single-arm phase II study and biomarker analysis."
+     },
+     {
+      "pmid": null,
+      "doi": "10.64898/2026.05.18.725836",
+      "title": "Identification of a large class of cancer–germline microproteins as a source of immunotherapeutic targets"
+     },
+     {
+      "pmid": "39561714",
+      "doi": "10.1016/j.crmeth.2024.100906",
+      "title": "Tumor-associated antigen prediction using a single-sample gene expression state inference algorithm."
+     },
+     {
+      "pmid": "42196419",
+      "doi": "10.3390/ijms27104425",
+      "title": "Prognostic Genes Linked to Asparagine Metabolism in Hepatocellular Carcinoma: Identification, Validation, and Regulatory Mechanisms Based on Transcriptome and Single-Cell RNA Sequencing."
+     }
+    ]
+   }
+  }
+ }
+}

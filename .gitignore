@@ -1,0 +1,20 @@
+# Real patient-derived reports: never commit
+test_report*.html
+test_report*.xlsx
+*.bam
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+# inspect logs (large)
+logs/
+~$*
+.claude/
+
+# secrets
+.env
+.env.*
+
+# generated reports (hold real candidate data)
+reports/
